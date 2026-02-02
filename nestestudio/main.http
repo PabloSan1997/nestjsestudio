@@ -1,0 +1,24 @@
+GET http://localhost:3000/songs
+
+###
+GET http://localhost:3000/songs/8v
+
+###
+POST http://localhost:3000/songs
+Content-Type: application/json
+
+{
+    "title":"hooa",
+    "artists":["hola"],
+    "releasedDate":"2022-09-18",
+    "duration":"00:02"
+}
+
+###
+PUT http://localhost:3000/songs/5
+
+###
+
+DELETE http://localhost:3000/songs/85
+
+###
